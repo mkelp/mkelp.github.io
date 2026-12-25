@@ -48,7 +48,9 @@ class: research-page
 </div> <div style="font-size: 1.2em; line-height: 1.6;">
 
 <p style="margin-bottom: 1.2em;">
-    We advance understanding of air quality and its connections to human and environmental systems. Using machine learning and computational modeling as tools for scientific discovery, we tackle complex challenges in air pollution and wildfire smoke. Our work aims to reveal new scientific insights through innovative methods and unconventional data sources.
+    We investigate how advances in AI, Earth observation, and computational modeling can reimagine our understanding of atmospheric chemistry. Our work aims to address fundamental questions in air pollution and inform environmental policy by advancing our ability to predict and mitigate the impacts of environmental change.
+
+    <!-- We advance understanding of air quality and its connections to human and environmental systems. Using machine learning and computational modeling as tools for scientific discovery, we tackle complex challenges in air pollution and wildfire smoke. Our work aims to reveal new scientific insights through innovative and unconventional methods. -->
   </p>
 <br />
   <!-- Inserted image (not sideways, full width with auto-scaling) -->
