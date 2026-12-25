@@ -48,7 +48,7 @@ class: research-page
 </div> <div style="font-size: 1.2em; line-height: 1.6;">
 
 <p style="margin-bottom: 1.2em;">
-    We investigate how advances in AI, Earth observation, and computational modeling can reimagine our understanding of air quality. Our work aims to tackle fundamental questions in atmospheric chemistry and inform environmental policy by improving our capacity to predict and mitigate the impacts of environmental extremes.
+    We investigate how advances in AI, Earth observation, and computational modeling can reimagine our understanding of atmospheric chemistry. Our work aims to tackle fundamental problems in air pollution and inform environmental policy by improving our capacity to predict and mitigate the impacts of environmental extremes.
 
     <!-- We advance understanding of air quality and its connections to human and environmental systems. Using machine learning and computational modeling as tools for scientific discovery, we tackle complex challenges in air pollution and wildfire smoke. Our work aims to reveal new scientific insights through innovative and unconventional methods. -->
   </p>
